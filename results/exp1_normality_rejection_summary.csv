@@ -1,0 +1,8 @@
+test,n_reject,n_total,reject_rate
+Shapiro-Wilk,30,30,1.0
+D'Agostino K²,30,30,1.0
+Lilliefors,30,30,1.0
+Jarque-Bera,30,30,1.0
+Kolmogorov-Smirnov,29,30,0.9666666666666667
+Anderson-Darling,30,30,1.0
+Cramér-von Mises,28,30,0.9333333333333333
